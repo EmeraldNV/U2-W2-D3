@@ -1,0 +1,30 @@
+main {
+  margin-block: 15rem;
+  @include flex(center, center);
+  & div:first-of-type {
+    height: 40vh;
+    @include layout();
+
+    & :first-child {
+      width: 60%;
+      @include flex(start, start);
+      flex-direction: column;
+
+      & :first-child {
+        width: 30vw;
+        flex-wrap: wrap;
+
+        & h1 {
+          @include heroText();
+        }
+      }
+      & :last-child {
+        @include heroText(2rem, 300, nth($color, 1));
+      }
+    }
+  }
+  & div:last-of-type {
+
+    height: 50vh;
+  }
+}

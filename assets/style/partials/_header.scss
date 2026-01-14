@@ -1,0 +1,37 @@
+body {
+  background-color: nth($color, 5);
+}
+
+header {
+  @include navBar;
+  @include flex(center);
+
+  
+
+  width: $width;
+  & div:first-child {
+    @include layout;
+    height: 50px;
+    @include flex(space-between);
+
+    & div h1 {
+      font-family: map-get(map-get($fonts, logo), family);
+      font-weight: map-get(map-get($fonts, logo), weight);
+      font-size: map-get(map-get($fonts, logo), size);
+      color: nth($color, 6);
+    }
+
+    & nav {
+      @include flex(center);
+      & ul {
+        & li {
+          margin-inline: 20px;
+        }
+
+        @include flex();
+      }
+    }
+  }
+}
+
+

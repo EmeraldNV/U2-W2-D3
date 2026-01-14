@@ -1,0 +1,31 @@
+$color: #f4f4f4, #0e6cff, #ff8700, #4caf50, #640fc5, #000000, #21063f;
+
+$fonts: (
+  logo: (
+    size: 30px,
+    weight: 900,
+    family: "Helvetica"
+  ),
+  navbar: (
+    size:24px,
+    family: "Times New Roman"
+  )
+);
+
+$width:100%;
+
+$heroFonts:(
+    header: (
+    size:60px,
+    weigth:900,
+    color:#3c0a75,
+    family: map-get(map-get($fonts,logo),family)
+),
+ subText: (
+    size:24px,
+    weigth:300,
+    color:#3c0a75,
+    family: map-get(map-get($fonts,logo),family)
+),
+)
+

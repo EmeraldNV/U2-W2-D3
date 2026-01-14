@@ -1,0 +1,30 @@
+@mixin navBar() {
+  list-style-type: none;
+  color: nth($color, 1);
+  
+}
+
+@mixin flex($justify:space-between,$align:center) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+}
+
+@mixin layout() {
+  width: 80vw;
+  display: flex;
+
+}
+
+@mixin heroText($sizeText:10rem,$weightText:900,$colorText:nth($color,7)){
+    font-size:$sizeText;
+    weight:$weightText;
+    color:$colorText;
+    font-family: map-get(map-get($fonts,logo),family)
+}
+
+
+@mixin imageHero() {
+    background-image: url("../media/img/wallpaper.jpg");
+    width: 300px;
+}
